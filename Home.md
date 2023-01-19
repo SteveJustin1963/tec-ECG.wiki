@@ -20,7 +20,25 @@ Myocardial infarction (heart attack): This condition can cause the Q wave and T 
 Bundle branch block: This condition can cause the QRS complex to be wide.
 Ventricular hypertrophy: This condition can cause the R wave and S wave to be tall.
 
- 
+ ## measure heartbeat and heart rate variability (HRV)
+
+Heart rate variability (HRV) is a measure of the variation in time between successive heartbeats. 
+very simple way...
+
+The formula you provided, HRV = HR/60 - RR interval, is not a standard way to calculate HRV.
+
+A more commonly used method to calculate HRV is to measure the time interval between successive R-peaks (or R-R intervals) on an electrocardiogram (ECG) and then calculate the standard deviation or root mean square of these intervals. This can provide insight into the autonomic nervous system's activity and overall cardiovascular health.
+
+## standard deviation 
+of R-R intervals using the R-R intervals data and the standard deviation formula
+`rr-sd`
+
+## root mean square 
+of R-R intervals using the R-R intervals data and the root mean square formula:
+`rr-rms`
+
+
+
 
 ## Ref 
 - https://en.wikipedia.org/wiki/Electrocardiography
