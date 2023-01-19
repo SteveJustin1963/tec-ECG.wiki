@@ -26,4 +26,5 @@ Ventricular hypertrophy: This condition can cause the R wave and S wave to be ta
 - https://en.wikipedia.org/wiki/Electrocardiography
 - https://www.circuitschools.com/ecg-monitoring-system-using-ad8232-with-arduino-or-esp32-iot-based/
 - https://hackaday.io/project/21046-heartypatch-a-single-lead-ecg-hr-patch-with-esp32
+- https://circuitdigest.com/microcontroller-projects/understanding-ecg-sensor-and-program-ad8232-ecg-sensor-with-arduino-to-diagnose-various-medical-conditions
 
