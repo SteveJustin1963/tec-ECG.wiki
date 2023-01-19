@@ -4,6 +4,9 @@ Electrocardiography is the process of producing an electrocardiogram (ECG or EKG
 
 ![image](https://user-images.githubusercontent.com/58069246/213349223-0ffe794c-f2df-4cb3-b3bb-9cfde88d8367.png)
 
+![image](https://user-images.githubusercontent.com/58069246/213350078-d7d3f203-7137-48b0-92e0-471c79199f58.png)
+
+
 In an electrocardiogram (ECG), the P wave represents the electrical activity of the atria as they contract and pump blood into the ventricles. The QRS complex represents the electrical activity of the ventricles as they contract and pump blood out of the heart. The T wave represents the electrical activity of the ventricles as they relax and refill with blood.
 
 The P wave is typically small and rounded, and it typically occurs before the QRS complex. The QRS complex is typically larger and more pronounced than the P wave, and it typically occurs after the P wave. The T wave is typically smaller and more rounded than the QRS complex, and it typically occurs after the QRS complex.
