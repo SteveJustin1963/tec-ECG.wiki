@@ -2,7 +2,22 @@
 ## ECG
 Electrocardiography is the process of producing an electrocardiogram (ECG or EKG[a]), a recording of the heart's electrical activity.[4] It is an electrogram of the heart which is a graph of voltage versus time of the electrical activity of the heart[5] using electrodes placed on the skin. These electrodes detect the small electrical changes that are a consequence of cardiac muscle depolarization followed by repolarization during each cardiac cycle (heartbeat).
 
-![420px-SinusRhythmLabels svg](https://user-images.githubusercontent.com/58069246/177038253-f36cbfcb-d96f-43c9-b28c-35d645a9a260.png)
+![image](https://user-images.githubusercontent.com/58069246/213349223-0ffe794c-f2df-4cb3-b3bb-9cfde88d8367.png)
+
+In an electrocardiogram (ECG), the P wave represents the electrical activity of the atria as they contract and pump blood into the ventricles. The QRS complex represents the electrical activity of the ventricles as they contract and pump blood out of the heart. The T wave represents the electrical activity of the ventricles as they relax and refill with blood.
+
+The P wave is typically small and rounded, and it typically occurs before the QRS complex. The QRS complex is typically larger and more pronounced than the P wave, and it typically occurs after the P wave. The T wave is typically smaller and more rounded than the QRS complex, and it typically occurs after the QRS complex.
+
+An abnormal or abnormal appearing P, Q, R, S, T wave in an electrocardiogram (ECG) can indicate a potential heart problem. The specific wave that shows a heart problem can vary depending on the condition.
+
+Some examples of heart problems that can be indicated by abnormal ECG waves include:
+
+Atrial fibrillation: This condition can cause the P wave to be absent or irregular.
+Myocardial infarction (heart attack): This condition can cause the Q wave and T wave to be abnormal.
+Bundle branch block: This condition can cause the QRS complex to be wide.
+Ventricular hypertrophy: This condition can cause the R wave and S wave to be tall.
+
+ 
 
 ## Ref 
 - https://en.wikipedia.org/wiki/Electrocardiography
